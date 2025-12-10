@@ -1,0 +1,16 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/src/main/AndroidManifest.xml:24:1-26:12
+INJECTED from /Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/src/main/AndroidManifest.xml:24:1-26:12
+	package
+		INJECTED from /Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/src/main/AndroidManifest.xml:24:11-69
+uses-sdk
+INJECTED from /Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/src/main/AndroidManifest.xml
+INJECTED from /Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/src/main/AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from /Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/src/main/AndroidManifest.xml

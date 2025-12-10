@@ -1,0 +1,25 @@
+{
+  "name": "react-native-turbo-uvc-camera",
+  "version": "0.0.0",
+  "description": "React Native module for USB Video Class (UVC) cameras on Android",
+  "main": "src/index",
+  "codegenConfig": {
+    "name": "UvcCameraSpec",
+    "type": "modules",
+    "jsSrcsDir": "src"
+  },
+  "author": "Gabriel Marinho <gmarinhodev@gmail.com> (https://github.com/Gabrimarin/react-native-uvc-camera)",
+  "license": "UNLICENSED",
+  "homepage": "https://github.com/Gabrimarin/react-native-uvc-camera/react-native-uvc-camera#readme",
+  "create-react-native-library": {
+    "type": "turbo-module",
+    "languages": "kotlin-objc",
+    "tools": [
+      "eslint",
+      "jest",
+      "lefthook",
+      "release-it"
+    ],
+    "version": "0.55.3"
+  }
+}

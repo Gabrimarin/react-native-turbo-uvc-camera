@@ -1,0 +1,182 @@
+{
+  "buildFiles": [
+    "/Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/src/main/jni/Android.mk",
+    "/Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/src/main/jni/Application.mk"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "/Users/macpro/Library/Android/sdk/ndk/27.0.12077973/ndk-build",
+      "NDK_PROJECT_PATH\u003dnull",
+      "APP_BUILD_SCRIPT\u003d/Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/src/main/jni/Android.mk",
+      "NDK_APPLICATION_MK\u003d/Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/src/main/jni/Application.mk",
+      "APP_ABI\u003darmeabi-v7a",
+      "NDK_ALL_ABIS\u003darmeabi-v7a",
+      "NDK_DEBUG\u003d1",
+      "APP_PLATFORM\u003dandroid-24",
+      "NDK_OUT\u003d/Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/build/intermediates/cxx/Debug/3w6937q5/obj",
+      "NDK_LIBS_OUT\u003d/Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/build/intermediates/cxx/Debug/3w6937q5/lib",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "/Users/macpro/Library/Android/sdk/ndk/27.0.12077973/ndk-build",
+    "NDK_PROJECT_PATH\u003dnull",
+    "APP_BUILD_SCRIPT\u003d/Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/src/main/jni/Android.mk",
+    "NDK_APPLICATION_MK\u003d/Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/src/main/jni/Application.mk",
+    "APP_ABI\u003darmeabi-v7a",
+    "NDK_ALL_ABIS\u003darmeabi-v7a",
+    "NDK_DEBUG\u003d1",
+    "APP_PLATFORM\u003dandroid-24",
+    "NDK_OUT\u003d/Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/build/intermediates/cxx/Debug/3w6937q5/obj",
+    "NDK_LIBS_OUT\u003d/Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/build/intermediates/cxx/Debug/3w6937q5/lib",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "UVCCamera-debug-armeabi-v7a": {
+      "buildCommandComponents": [
+        "/Users/macpro/Library/Android/sdk/ndk/27.0.12077973/ndk-build",
+        "NDK_PROJECT_PATH\u003dnull",
+        "APP_BUILD_SCRIPT\u003d/Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/src/main/jni/Android.mk",
+        "NDK_APPLICATION_MK\u003d/Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/src/main/jni/Application.mk",
+        "APP_ABI\u003darmeabi-v7a",
+        "NDK_ALL_ABIS\u003darmeabi-v7a",
+        "NDK_DEBUG\u003d1",
+        "APP_PLATFORM\u003dandroid-24",
+        "NDK_OUT\u003d/Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/build/intermediates/cxx/Debug/3w6937q5/obj",
+        "NDK_LIBS_OUT\u003d/Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/build/intermediates/cxx/Debug/3w6937q5/lib",
+        "/Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/build/intermediates/cxx/Debug/3w6937q5/obj/local/armeabi-v7a/libUVCCamera.so"
+      ],
+      "toolchain": "toolchain-armeabi-v7a",
+      "abi": "armeabi-v7a",
+      "artifactName": "UVCCamera",
+      "output": "/Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/build/intermediates/cxx/Debug/3w6937q5/obj/local/armeabi-v7a/libUVCCamera.so"
+    },
+    "uvc-debug-armeabi-v7a": {
+      "buildCommandComponents": [
+        "/Users/macpro/Library/Android/sdk/ndk/27.0.12077973/ndk-build",
+        "NDK_PROJECT_PATH\u003dnull",
+        "APP_BUILD_SCRIPT\u003d/Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/src/main/jni/Android.mk",
+        "NDK_APPLICATION_MK\u003d/Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/src/main/jni/Application.mk",
+        "APP_ABI\u003darmeabi-v7a",
+        "NDK_ALL_ABIS\u003darmeabi-v7a",
+        "NDK_DEBUG\u003d1",
+        "APP_PLATFORM\u003dandroid-24",
+        "NDK_OUT\u003d/Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/build/intermediates/cxx/Debug/3w6937q5/obj",
+        "NDK_LIBS_OUT\u003d/Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/build/intermediates/cxx/Debug/3w6937q5/lib",
+        "/Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/build/intermediates/cxx/Debug/3w6937q5/obj/local/armeabi-v7a/libuvc.so"
+      ],
+      "toolchain": "toolchain-armeabi-v7a",
+      "abi": "armeabi-v7a",
+      "artifactName": "uvc",
+      "output": "/Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/build/intermediates/cxx/Debug/3w6937q5/obj/local/armeabi-v7a/libuvc.so"
+    },
+    "usb100_static-debug-armeabi-v7a": {
+      "buildCommandComponents": [
+        "/Users/macpro/Library/Android/sdk/ndk/27.0.12077973/ndk-build",
+        "NDK_PROJECT_PATH\u003dnull",
+        "APP_BUILD_SCRIPT\u003d/Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/src/main/jni/Android.mk",
+        "NDK_APPLICATION_MK\u003d/Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/src/main/jni/Application.mk",
+        "APP_ABI\u003darmeabi-v7a",
+        "NDK_ALL_ABIS\u003darmeabi-v7a",
+        "NDK_DEBUG\u003d1",
+        "APP_PLATFORM\u003dandroid-24",
+        "NDK_OUT\u003d/Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/build/intermediates/cxx/Debug/3w6937q5/obj",
+        "NDK_LIBS_OUT\u003d/Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/build/intermediates/cxx/Debug/3w6937q5/lib",
+        "/Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/build/intermediates/cxx/Debug/3w6937q5/obj/local/armeabi-v7a/libusb100_static.a"
+      ],
+      "toolchain": "toolchain-armeabi-v7a",
+      "abi": "armeabi-v7a",
+      "artifactName": "usb100_static",
+      "output": "/Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/build/intermediates/cxx/Debug/3w6937q5/obj/local/armeabi-v7a/libusb100_static.a"
+    },
+    "uvc_static-debug-armeabi-v7a": {
+      "buildCommandComponents": [
+        "/Users/macpro/Library/Android/sdk/ndk/27.0.12077973/ndk-build",
+        "NDK_PROJECT_PATH\u003dnull",
+        "APP_BUILD_SCRIPT\u003d/Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/src/main/jni/Android.mk",
+        "NDK_APPLICATION_MK\u003d/Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/src/main/jni/Application.mk",
+        "APP_ABI\u003darmeabi-v7a",
+        "NDK_ALL_ABIS\u003darmeabi-v7a",
+        "NDK_DEBUG\u003d1",
+        "APP_PLATFORM\u003dandroid-24",
+        "NDK_OUT\u003d/Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/build/intermediates/cxx/Debug/3w6937q5/obj",
+        "NDK_LIBS_OUT\u003d/Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/build/intermediates/cxx/Debug/3w6937q5/lib",
+        "/Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/build/intermediates/cxx/Debug/3w6937q5/obj/local/armeabi-v7a/libuvc_static.a"
+      ],
+      "toolchain": "toolchain-armeabi-v7a",
+      "abi": "armeabi-v7a",
+      "artifactName": "uvc_static",
+      "output": "/Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/build/intermediates/cxx/Debug/3w6937q5/obj/local/armeabi-v7a/libuvc_static.a"
+    },
+    "jpeg-turbo1500-debug-armeabi-v7a": {
+      "buildCommandComponents": [
+        "/Users/macpro/Library/Android/sdk/ndk/27.0.12077973/ndk-build",
+        "NDK_PROJECT_PATH\u003dnull",
+        "APP_BUILD_SCRIPT\u003d/Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/src/main/jni/Android.mk",
+        "NDK_APPLICATION_MK\u003d/Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/src/main/jni/Application.mk",
+        "APP_ABI\u003darmeabi-v7a",
+        "NDK_ALL_ABIS\u003darmeabi-v7a",
+        "NDK_DEBUG\u003d1",
+        "APP_PLATFORM\u003dandroid-24",
+        "NDK_OUT\u003d/Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/build/intermediates/cxx/Debug/3w6937q5/obj",
+        "NDK_LIBS_OUT\u003d/Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/build/intermediates/cxx/Debug/3w6937q5/lib",
+        "/Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/build/intermediates/cxx/Debug/3w6937q5/obj/local/armeabi-v7a/libjpeg-turbo1500.so"
+      ],
+      "toolchain": "toolchain-armeabi-v7a",
+      "abi": "armeabi-v7a",
+      "artifactName": "jpeg-turbo1500",
+      "output": "/Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/build/intermediates/cxx/Debug/3w6937q5/obj/local/armeabi-v7a/libjpeg-turbo1500.so"
+    },
+    "jpeg-turbo1500_static-debug-armeabi-v7a": {
+      "buildCommandComponents": [
+        "/Users/macpro/Library/Android/sdk/ndk/27.0.12077973/ndk-build",
+        "NDK_PROJECT_PATH\u003dnull",
+        "APP_BUILD_SCRIPT\u003d/Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/src/main/jni/Android.mk",
+        "NDK_APPLICATION_MK\u003d/Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/src/main/jni/Application.mk",
+        "APP_ABI\u003darmeabi-v7a",
+        "NDK_ALL_ABIS\u003darmeabi-v7a",
+        "NDK_DEBUG\u003d1",
+        "APP_PLATFORM\u003dandroid-24",
+        "NDK_OUT\u003d/Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/build/intermediates/cxx/Debug/3w6937q5/obj",
+        "NDK_LIBS_OUT\u003d/Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/build/intermediates/cxx/Debug/3w6937q5/lib",
+        "/Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/build/intermediates/cxx/Debug/3w6937q5/obj/local/armeabi-v7a/libjpeg-turbo1500_static.a"
+      ],
+      "toolchain": "toolchain-armeabi-v7a",
+      "abi": "armeabi-v7a",
+      "artifactName": "jpeg-turbo1500_static",
+      "output": "/Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/build/intermediates/cxx/Debug/3w6937q5/obj/local/armeabi-v7a/libjpeg-turbo1500_static.a"
+    },
+    "usb100-debug-armeabi-v7a": {
+      "buildCommandComponents": [
+        "/Users/macpro/Library/Android/sdk/ndk/27.0.12077973/ndk-build",
+        "NDK_PROJECT_PATH\u003dnull",
+        "APP_BUILD_SCRIPT\u003d/Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/src/main/jni/Android.mk",
+        "NDK_APPLICATION_MK\u003d/Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/src/main/jni/Application.mk",
+        "APP_ABI\u003darmeabi-v7a",
+        "NDK_ALL_ABIS\u003darmeabi-v7a",
+        "NDK_DEBUG\u003d1",
+        "APP_PLATFORM\u003dandroid-24",
+        "NDK_OUT\u003d/Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/build/intermediates/cxx/Debug/3w6937q5/obj",
+        "NDK_LIBS_OUT\u003d/Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/build/intermediates/cxx/Debug/3w6937q5/lib",
+        "/Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/build/intermediates/cxx/Debug/3w6937q5/obj/local/armeabi-v7a/libusb100.so"
+      ],
+      "toolchain": "toolchain-armeabi-v7a",
+      "abi": "armeabi-v7a",
+      "artifactName": "usb100",
+      "output": "/Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/build/intermediates/cxx/Debug/3w6937q5/obj/local/armeabi-v7a/libusb100.so"
+    }
+  },
+  "toolchains": {
+    "toolchain-armeabi-v7a": {
+      "cCompilerExecutable": "/Users/macpro/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang",
+      "cppCompilerExecutable": "/Users/macpro/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++"
+    }
+  },
+  "cFileExtensions": [
+    "S",
+    "c"
+  ],
+  "cppFileExtensions": [
+    "cpp"
+  ]
+}

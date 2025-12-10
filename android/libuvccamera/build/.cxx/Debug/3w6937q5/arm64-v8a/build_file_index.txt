@@ -1,0 +1,2 @@
+/Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/src/main/jni/Android.mk
+/Users/macpro/Desktop/ROCKIT/UVCCamera/libuvccamera/src/main/jni/Application.mk
